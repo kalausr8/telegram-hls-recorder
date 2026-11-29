@@ -2,9 +2,9 @@
   "record_id": "JXA9ZG",
   "url": "https://www.tango.me/halla3",
   "username": "halla3",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 28,
+  "size_mb": 7.92,
   "hls_status": "recording",
-  "updated_at": "2026-11-29T00:21:51.471968+00:00"
+  "updated_at": "2026-11-29T00:22:55.246840+00:00"
 }
