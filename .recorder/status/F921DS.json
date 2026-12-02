@@ -2,9 +2,9 @@
   "record_id": "F921DS",
   "url": "https://www.tango.me/amazon35",
   "username": "amazon35",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 64,
+  "size_mb": 18.45,
   "hls_status": "recording",
-  "updated_at": "2026-12-02T03:38:09.510128+00:00"
+  "updated_at": "2026-12-02T03:39:12.958213+00:00"
 }
