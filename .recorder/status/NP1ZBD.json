@@ -2,9 +2,9 @@
   "record_id": "NP1ZBD",
   "url": "https://www.tango.me/helinx",
   "username": "helinx",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 61,
+  "segments_count": 60,
+  "size_mb": 17.09,
   "hls_status": "recording",
-  "updated_at": "2026-12-02T14:22:26.387184+00:00"
+  "updated_at": "2026-12-02T14:23:26.399560+00:00"
 }
