@@ -2,9 +2,9 @@
   "record_id": "Q9KV72",
   "url": "https://www.tango.me/cuddly-moose-127504",
   "username": "cuddly-moose-127504",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 123,
+  "segments_count": 55,
+  "size_mb": 15.62,
   "hls_status": "recording",
-  "updated_at": "2026-12-03T19:03:09.272408+00:00"
+  "updated_at": "2026-12-03T19:05:11.066491+00:00"
 }
