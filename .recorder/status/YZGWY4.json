@@ -2,9 +2,9 @@
   "record_id": "YZGWY4",
   "url": "https://www.tango.me/wes-326",
   "username": "wes-326",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 64,
+  "size_mb": 18.05,
   "hls_status": "recording",
-  "updated_at": "2026-12-03T13:10:45.247917+00:00"
+  "updated_at": "2026-12-03T13:11:48.302151+00:00"
 }
