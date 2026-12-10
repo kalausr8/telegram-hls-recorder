@@ -2,9 +2,9 @@
   "record_id": "VQAM3G",
   "url": "https://www.tango.me/amazon35",
   "username": "amazon35",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 65,
+  "segments_count": 64,
+  "size_mb": 18.32,
   "hls_status": "recording",
-  "updated_at": "2026-12-10T08:26:02.541914+00:00"
+  "updated_at": "2026-12-10T08:27:06.500801+00:00"
 }
