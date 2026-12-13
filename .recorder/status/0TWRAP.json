@@ -2,9 +2,9 @@
   "record_id": "0TWRAP",
   "url": "https://www.tango.me/halla3",
   "username": "halla3",
-  "duration_seconds": 64,
-  "segments_count": 64,
-  "size_mb": 18.2,
+  "duration_seconds": 128,
+  "segments_count": 128,
+  "size_mb": 36.41,
   "hls_status": "recording",
-  "updated_at": "2026-12-13T13:02:20.352387+00:00"
+  "updated_at": "2026-12-13T13:03:24.321147+00:00"
 }
