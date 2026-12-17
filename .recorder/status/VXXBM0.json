@@ -2,9 +2,9 @@
   "record_id": "VXXBM0",
   "url": "https://www.tango.me/halla3",
   "username": "halla3",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 63,
+  "size_mb": 17.91,
   "hls_status": "recording",
-  "updated_at": "2026-12-17T19:58:32.671950+00:00"
+  "updated_at": "2026-12-17T19:59:35.608820+00:00"
 }
