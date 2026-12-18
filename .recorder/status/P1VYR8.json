@@ -2,9 +2,9 @@
   "record_id": "P1VYR8",
   "url": "https://www.tango.me/tattoo",
   "username": "tattoo",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 64,
+  "size_mb": 18.02,
   "hls_status": "recording",
-  "updated_at": "2026-12-18T04:51:36.112840+00:00"
+  "updated_at": "2026-12-18T04:52:39.629802+00:00"
 }
