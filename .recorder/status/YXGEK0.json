@@ -2,9 +2,9 @@
   "record_id": "YXGEK0",
   "url": "https://www.tango.me/mooni",
   "username": "mooni",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 63,
+  "size_mb": 17.94,
   "hls_status": "recording",
-  "updated_at": "2026-12-18T16:57:09.895157+00:00"
+  "updated_at": "2026-12-18T16:58:12.822543+00:00"
 }
