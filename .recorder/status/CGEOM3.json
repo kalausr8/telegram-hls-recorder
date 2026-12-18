@@ -2,9 +2,9 @@
   "record_id": "CGEOM3",
   "url": "https://www.tango.me/sa_ara_00",
   "username": "sa_ara_00",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 65,
+  "segments_count": 64,
+  "size_mb": 16.41,
   "hls_status": "recording",
-  "updated_at": "2026-12-18T17:44:43.215325+00:00"
+  "updated_at": "2026-12-18T17:45:46.947835+00:00"
 }
