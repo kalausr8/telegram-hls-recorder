@@ -2,9 +2,9 @@
   "record_id": "FOB0C7",
   "url": "https://www.tango.me/helinx",
   "username": "helinx",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 62,
+  "segments_count": 61,
+  "size_mb": 0.52,
   "hls_status": "recording",
-  "updated_at": "2026-12-19T17:43:25.588235+00:00"
+  "updated_at": "2026-12-19T17:44:27.057540+00:00"
 }
