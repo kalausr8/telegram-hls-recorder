@@ -2,9 +2,9 @@
   "record_id": "OLKKQ4",
   "url": "https://www.tango.me/helinx",
   "username": "helinx",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 65,
+  "segments_count": 65,
+  "size_mb": 0.55,
   "hls_status": "recording",
-  "updated_at": "2026-12-20T01:46:30.455410+00:00"
+  "updated_at": "2026-12-20T01:47:34.557925+00:00"
 }
