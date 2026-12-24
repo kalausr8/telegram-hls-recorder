@@ -2,9 +2,9 @@
   "record_id": "HDIBFS",
   "url": "https://www.tango.me/sa_ara_00",
   "username": "sa_ara_00",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 64,
+  "size_mb": 18.26,
   "hls_status": "recording",
-  "updated_at": "2026-12-24T12:39:33.881162+00:00"
+  "updated_at": "2026-12-24T12:40:37.224249+00:00"
 }
