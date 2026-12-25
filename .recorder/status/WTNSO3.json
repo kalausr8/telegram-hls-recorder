@@ -2,9 +2,9 @@
   "record_id": "WTNSO3",
   "url": "https://www.tango.me/wes-326",
   "username": "wes-326",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 123,
+  "segments_count": 53,
+  "size_mb": 14.95,
   "hls_status": "recording",
-  "updated_at": "2026-12-25T15:02:40.712627+00:00"
+  "updated_at": "2026-12-25T15:04:42.951407+00:00"
 }
