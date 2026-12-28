@@ -2,9 +2,9 @@
   "record_id": "ATHCSN",
   "url": "https://www.tango.me/halla3",
   "username": "halla3",
-  "duration_seconds": 191,
-  "segments_count": 190,
-  "size_mb": 54.02,
+  "duration_seconds": 256,
+  "segments_count": 255,
+  "size_mb": 72.29,
   "hls_status": "recording",
-  "updated_at": "2026-12-28T15:03:43.293659+00:00"
+  "updated_at": "2026-12-28T15:04:48.029034+00:00"
 }
