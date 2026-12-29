@@ -2,9 +2,9 @@
   "record_id": "WS8TDB",
   "url": "https://www.tango.me/gazal1",
   "username": "gazal1",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 62,
+  "size_mb": 5.68,
   "hls_status": "recording",
-  "updated_at": "2026-12-29T18:24:41.678360+00:00"
+  "updated_at": "2026-12-29T18:25:45.046246+00:00"
 }
