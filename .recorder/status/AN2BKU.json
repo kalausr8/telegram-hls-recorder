@@ -2,9 +2,9 @@
   "record_id": "AN2BKU",
   "url": "https://www.tango.me/soso111",
   "username": "soso111",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 64,
+  "size_mb": 18.18,
   "hls_status": "recording",
-  "updated_at": "2026-12-30T19:56:59.319534+00:00"
+  "updated_at": "2026-12-30T19:58:02.274978+00:00"
 }
