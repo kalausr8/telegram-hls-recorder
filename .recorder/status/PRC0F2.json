@@ -2,9 +2,9 @@
   "record_id": "PRC0F2",
   "url": "https://www.tango.me/nirmin-4",
   "username": "nirmin-4",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 64,
+  "size_mb": 18.23,
   "hls_status": "recording",
-  "updated_at": "2026-12-31T18:07:50.608717+00:00"
+  "updated_at": "2026-12-31T18:08:53.866423+00:00"
 }
