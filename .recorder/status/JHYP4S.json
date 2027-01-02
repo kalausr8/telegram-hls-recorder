@@ -2,9 +2,9 @@
   "record_id": "JHYP4S",
   "url": "https://www.tango.me/amazon35",
   "username": "amazon35",
-  "duration_seconds": 1,
-  "segments_count": 0,
-  "size_mb": 0.0,
+  "duration_seconds": 64,
+  "segments_count": 64,
+  "size_mb": 18.13,
   "hls_status": "recording",
-  "updated_at": "2027-01-02T06:33:52.640811+00:00"
+  "updated_at": "2027-01-02T06:34:56.428378+00:00"
 }
